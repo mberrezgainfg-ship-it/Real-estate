@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HorizonEstate | Luxury Real Estate &amp; Serviced Residences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand">
+        <span class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" />
+          </svg>
+        </span>
+        <span class="brand-name">HorizonEstate</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#" class="nav-link active" data-nav-filter="all">Home</a>
+        <a href="#listings" class="nav-link" data-nav-filter="all">Properties</a>
+        <a href="#listings" class="nav-link" data-nav-filter="sale">For Sale</a>
+        <a href="#listings" class="nav-link" data-nav-filter="rent">For Rent</a>
+        <a href="#footer" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="profile-btn" aria-label="User Account">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.33 0-8 2.17-8 5v1h16v-1c0-2.83-3.67-5-8-5z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-banner">
+          <div class="hero-overlay">
+            <span class="hero-pill">
+              <span class="dot orange-dot"></span> CURATED EXECUTIVE LEASES
+            </span>
+            <h1>Flexible Rentals Tailored to Your Lifestyle</h1>
+            <p>
+              Short and long-term serviced living with white-glove concierge
+              amenities, fully turnkey furnishings, and flexible contractual options.
+            </p>
+            <a href="#listings" class="btn btn-primary">
+              Explore Rental Listings
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Overlapping Search Bar -->
+        <form class="search-bar" id="searchForm">
+          <div class="search-field">
+            <label for="locationInput">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F25C19" stroke-width="2.2">
+                <path d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10z" />
+                <circle cx="12" cy="11" r="2.5" />
+              </svg>
+              TARGET LOCATION
+            </label>
+            <input
+              type="text"
+              id="locationInput"
+              placeholder="City, neighborhood, or zip (e.g. Beverly Hills, Miami)"
+            />
+          </div>
+
+          <div class="search-divider"></div>
+
+          <div class="search-field">
+            <label for="typeSelect">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F25C19" stroke-width="2.2">
+                <rect x="3" y="3" width="7" height="18" rx="1" />
+                <rect x="14" y="8" width="7" height="13" rx="1" />
+              </svg>
+              PROPERTY TYPE
+            </label>
+            <select id="typeSelect">
+              <option value="all">All Architectural Types</option>
+              <option value="villa">Modern Villa</option>
+              <option value="penthouse">Penthouse</option>
+              <option value="manor">Estate / Manor</option>
+            </select>
+          </div>
+
+          <div class="search-divider"></div>
+
+          <div class="search-field">
+            <label for="budgetSelect">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F25C19" stroke-width="2.2">
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+                <circle cx="12" cy="12" r="2.5" />
+              </svg>
+              BUDGET / PRICE RANGE
+            </label>
+            <select id="budgetSelect">
+              <option value="all">Any Price Bracket</option>
+              <option value="rent-under-15k">Rent: Under $15,000/mo</option>
+              <option value="sale-under-25m">Sale: Under $2.5M</option>
+              <option value="sale-over-25m">Sale: $2.5M+</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary search-submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+            Search Homes
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED RESIDENCES ================= -->
+    <section class="listings-section" id="listings">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow"><span class="dot orange-dot"></span> SIGNATURE PORTFOLIO</span>
+            <h2>Featured Horizon Residences</h2>
+            <p class="section-subtitle">
+              Hand-picked premier properties currently available for ownership and lease.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist">
+            <button class="filter-tab active" data-filter="all">All Listings</button>
+            <button class="filter-tab" data-filter="sale">For Sale</button>
+            <button class="filter-tab" data-filter="rent">For Rent</button>
+          </div>
+        </div>
+
+        <div class="property-grid" id="propertyGrid">
+          <!-- Card 1 -->
+          <article
+            class="property-card"
+            data-status="sale"
+            data-type="villa"
+            data-price="2850000"
+            data-location="Beverly Crest, Los Angeles, CA"
+            data-title="Villa Serenita"
+            data-display-price="$2,850,000"
+            data-tag="FREEHOLD TITLE"
+            data-specs="5 Beds • 6 Baths • 520 m²"
+            data-desc="Architectural glass and limestone sanctuary perched in Beverly Crest with infinity pool and panoramic canyon views."
+          >
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80" alt="Villa Serenita" />
+              <span class="badge badge-sale">For Sale</span>
+              <button class="fav-btn" aria-label="Save property">♡</button>
+            </div>
+            <div class="card-body">
+              <div class="price-row">
+                <span class="price">$2,850,000</span>
+                <span class="category-tag">FREEHOLD TITLE</span>
+              </div>
+              <h3>Villa Serenita</h3>
+              <p class="location">📍 Beverly Crest, Los Angeles, CA</p>
+              <div class="specs-row">
+                <span>🛏 5 Beds</span>
+                <span>🛁 6 Baths</span>
+                <span>📐 520 m²</span>
+              </div>
+              <button class="btn btn-primary btn-full view-details-btn">View Details →</button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article
+            class="property-card"
+            data-status="rent"
+            data-type="penthouse"
+            data-price="8500"
+            data-location="Downtown Waterfront, Miami, FL"
+            data-title="The Azure Penthouse"
+            data-display-price="$8,500 /mo"
+            data-tag="FURNISHED"
+            data-specs="3 Beds • 3 Baths • 280 m²"
+            data-desc="Full-floor waterfront sky residence featuring wrap-around Biscayne Bay terraces, private elevator foyer, and bespoke Italian furnishings."
+          >
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="The Azure Penthouse" />
+              <span class="badge badge-rent"><span class="dot orange-dot"></span> For Rent</span>
+              <button class="fav-btn" aria-label="Save property">♡</button>
+            </div>
+            <div class="card-body">
+              <div class="price-row">
+                <span class="price">$8,500 <small>/mo</small></span>
+                <span class="category-tag">FURNISHED</span>
+              </div>
+              <h3>The Azure Penthouse</h3>
+              <p class="location">📍 Downtown Waterfront, Miami, FL</p>
+              <div class="specs-row">
+                <span>🛏 3 Beds</span>
+                <span>🛁 3 Baths</span>
+                <span>📐 280 m²</span>
+              </div>
+              <button class="btn btn-primary btn-full view-details-btn">View Details →</button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article
+            class="property-card"
+            data-status="sale"
+            data-type="manor"
+            data-price="3400000"
+            data-location="Aspen Woods, Colorado"
+            data-title="Modernist Horizon Manor"
+            data-display-price="$3,400,000"
+            data-tag="PRIVATE ACREAGE"
+            data-specs="6 Beds • 7 Baths • 640 m²"
+            data-desc="Timber, steel, and floor-to-ceiling thermal glass estate surrounded by private alpine pines and direct ski-trail access."
+          >
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80" alt="Modernist Horizon Manor" />
+              <span class="badge badge-sale">For Sale</span>
+              <button class="fav-btn" aria-label="Save property">♡</button>
+            </div>
+            <div class="card-body">
+              <div class="price-row">
+                <span class="price">$3,400,000</span>
+                <span class="category-tag">PRIVATE ACREAGE</span>
+              </div>
+              <h3>Modernist Horizon Manor</h3>
+              <p class="location">📍 Aspen Woods, Colorado</p>
+              <div class="specs-row">
+                <span>🛏 6 Beds</span>
+                <span>🛁 7 Baths</span>
+                <span>📐 640 m²</span>
+              </div>
+              <button class="btn btn-primary btn-full view-details-btn">View Details →</button>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article
+            class="property-card"
+            data-status="sale"
+            data-type="villa"
+            data-price="1980000"
+            data-location="Paradise Valley, Scottsdale, AZ"
+            data-title="Sunset Ridge Estate"
+            data-display-price="$1,980,000"
+            data-tag="DESERT MODERN"
+            data-specs="4 Beds • 4.5 Baths • 410 m²"
+            data-desc="Cantilevered desert residence framed by saguaro gardens, sunken fire lounge, and zero-edge reflection pool."
+          >
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Sunset Ridge Estate" />
+              <span class="badge badge-sale">For Sale</span>
+              <button class="fav-btn" aria-label="Save property">♡</button>
+            </div>
+            <div class="card-body">
+              <div class="price-row">
+                <span class="price">$1,980,000</span>
+                <span class="category-tag">DESERT MODERN</span>
+              </div>
+              <h3>Sunset Ridge Estate</h3>
+              <p class="location">📍 Paradise Valley, Scottsdale, AZ</p>
+              <div class="specs-row">
+                <span>🛏 4 Beds</span>
+                <span>🛁 4.5 Baths</span>
+                <span>📐 410 m²</span>
+              </div>
+              <button class="btn btn-primary btn-full view-details-btn">View Details →</button>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article
+            class="property-card"
+            data-status="rent"
+            data-type="villa"
+            data-price="12000"
+            data-location="Laguna Beach, California"
+            data-title="The Glass Pavillion"
+            data-display-price="$12,000 /mo"
+            data-tag="COASTAL LUXURY"
+            data-specs="4 Beds • 5 Baths • 390 m²"
+            data-desc="Oceanfront architectural pavilion with retractable glass walls opening directly onto a Pacific bluff deck."
+          >
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="The Glass Pavillion" />
+              <span class="badge badge-rent"><span class="dot orange-dot"></span> For Rent</span>
+              <button class="fav-btn" aria-label="Save property">♡</button>
+            </div>
+            <div class="card-body">
+              <div class="price-row">
+                <span class="price">$12,000 <small>/mo</small></span>
+                <span class="category-tag">COASTAL LUXURY</span>
+              </div>
+              <h3>The Glass Pavillion</h3>
+              <p class="location">📍 Laguna Beach, California</p>
+              <div class="specs-row">
+                <span>🛏 4 Beds</span>
+                <span>🛁 5 Baths</span>
+                <span>📐 390 m²</span>
+              </div>
+              <button class="btn btn-primary btn-full view-details-btn">View Details →</button>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article
+            class="property-card"
+            data-status="rent"
+            data-type="penthouse"
+            data-price="9400"
+            data-location="SoHo Cast Iron District, New York, NY"
+            data-title="Mercer Street Loft"
+            data-display-price="$9,400 /mo"
+            data-tag="SERVICED LOFT"
+            data-specs="3 Beds • 3 Baths • 310 m²"
+            data-desc="Double-height brick and steel loft featuring 16-foot arched windows, chef's kitchen, and 24/7 private concierge."
+          >
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Mercer Street Loft" />
+              <span class="badge badge-rent"><span class="dot orange-dot"></span> For Rent</span>
+              <button class="fav-btn" aria-label="Save property">♡</button>
+            </div>
+            <div class="card-body">
+              <div class="price-row">
+                <span class="price">$9,400 <small>/mo</small></span>
+                <span class="category-tag">SERVICED LOFT</span>
+              </div>
+              <h3>Mercer Street Loft</h3>
+              <p class="location">📍 SoHo, New York, NY</p>
+              <div class="specs-row">
+                <span>🛏 3 Beds</span>
+                <span>🛁 3 Baths</span>
+                <span>📐 310 m²</span>
+              </div>
+              <button class="btn btn-primary btn-full view-details-btn">View Details →</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-message" id="emptyMessage" hidden>
+          No properties matched your filter. Click <strong>All Listings</strong> to reset.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= THE HORIZON BENCHMARK ================= -->
+    <section class="benchmark-section">
+      <div class="container">
+        <div class="benchmark-header">
+          <span class="eyebrow">THE HORIZON BENCHMARK</span>
+          <h2>Precision Architecture, Principled Representation</h2>
+          <p class="section-subtitle">
+            From private client representation to institutional asset management, we deliver
+            transparency across high-intent real estate transactions.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">📈</div>
+            <div class="stat-number">$1.2B+</div>
+            <div class="stat-title">Properties Sold</div>
+            <p>Cumulative value of prime residential &amp; architectural estates brokered globally.</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">☺</div>
+            <div class="stat-number">99.4%</div>
+            <div class="stat-title">Client Satisfaction</div>
+            <p>Independent audit rate verified across verified buyers and high-net-worth sellers.</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">🏅</div>
+            <div class="stat-number">15+</div>
+            <div class="stat-title">Years Excellence</div>
+            <p>Continuously setting regional benchmarks in architectural curation and legal advisory.</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">🎧</div>
+            <div class="stat-number">24/7</div>
+            <div class="stat-title">Dedicated Concierge</div>
+            <p>Direct access to private client advisors, off-market briefings, and escrow liaisons.</p>
+          </div>
+        </div>
+
+        <!-- Licensed Brokerage Credentials Banner -->
+        <div class="credentials-banner">
+          <div class="credentials-left">
+            <div class="stat-icon">🏛</div>
+            <div>
+              <h4>Licensed Brokerage Credentials</h4>
+              <p>NREC Verified License #RE-90821-NY. Dedicated escrow protection and legal fidelity guarantees.</p>
+            </div>
+          </div>
+
+          <div class="credentials-right">
+            <div class="advisory-phone">
+              <span>Immediate Advisory Desk</span>
+              <strong>+1 (800) 555-HORIZON</strong>
+            </div>
+            <a href="tel:+18005554674" class="btn btn-primary">📞 Call Advisory</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-brand">HorizonEstate</h3>
+          <p>
+            Pioneering high-intent property acquisition, architectural transparency,
+            and modern portfolio intelligence across premium locations.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>OFFICE &amp; ADVISORY</h4>
+          <p>480 Grand Vista Boulevard, Suite 1200<br />Metropolitan Tower, NY 10019</p>
+          <p>Direct: +1 (800) 482-9900<br />Inquiries: contact@horizonestate.com</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>LICENSING &amp; TRUST</h4>
+          <p>
+            Licensed Real Estate Brokerage #RE-90821-NY. Certified Commercial &amp;
+            Luxury Residential Practice under NREC Oversight.
+          </p>
+          <p class="verified-note">✔ Verified brokerage operations</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>CONNECT</h4>
+          <p>Follow our real-time property indexes, market updates, and architectural showcases.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Website">🌐</a>
+            <a href="#" aria-label="Share">↗</a>
+            <a href="#" aria-label="Email">✉</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 HorizonEstate Global Real Estate Holdings LLC. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Equal Housing Opportunity</a>
+          <a href="#">Privacy Architecture</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PROPERTY DETAILS MODAL ================= -->
+  <div class="modal-backdrop" id="propertyModal" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" aria-label="Close">✕</button>
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-content">
+        <span class="category-tag" id="modalTag"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="location" id="modalLocation"></p>
+        <p class="modal-price" id="modalPrice"></p>
+        <p class="modal-specs" id="modalSpecs"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <button class="btn btn-primary btn-full" id="bookViewingBtn">Schedule Private Viewing</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
